@@ -922,7 +922,6 @@ html {
 .application-inner {
   margin: 0 auto;
   width: 80%;
-  padding-top: 2.4rem;
   text-align: center;
   font-size: 1rem;
   font-weight: 400;
@@ -936,8 +935,15 @@ html {
   }
 }
 
+.registration-text {
+  padding-top: .5rem;
+  line-height: 1.4;
+}
+
 @media (min-width: 768px) {
   .registration-text {
+    line-height: 1.75;
+    padding-top: 0;
     padding: 1.4rem 0 0.5rem 0;
   }
 }
@@ -945,7 +951,7 @@ html {
 .registration-bottom-1 {
   text-align: center;
   max-width: 100%;
-  padding-top: 0.64rem;
+  padding-top: 0.24rem;
 }
 
 @media (min-width: 768px) {
@@ -979,9 +985,33 @@ html {
   }
 }
 
+@media (min-width: 500px) and (max-width: 768px) {
+  .application-box {
+    padding-top: 1rem;
+  }
+}
+
+.registration-bottom-2 {
+  margin-top: .3rem;
+}
+
+@media (min-width: 768px) {
+  .application-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    max-width: 70rem;
+    margin: 0 auto;
+  }
+
+  .registration-bottom-2 {
+    margin-top: 0;
+  }
+}
+
 .course {
   width: auto;
-
 }
 
 .course .container {
@@ -1734,4 +1764,3 @@ div .first {
     font-weight: 400;
   }
 }
-
